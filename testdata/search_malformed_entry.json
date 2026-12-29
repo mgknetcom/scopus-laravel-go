@@ -1,0 +1,19 @@
+{
+  "search-results": {
+    "opensearch:totalResults": "3",
+    "entry": [
+      {
+        "eid": " 2-s2.0-456 ",
+        "dc:identifier": "SCOPUS_ID:456",
+        "dc:title": "  Defensive mapping  ",
+        "prism:doi": "not-a-doi",
+        "prism:isbn": [{"$": "9781234567890"}],
+        "prism:issn": {"@value": "1234-5678"},
+        "prism:coverDate": "Published in 2023",
+        "citedby-count": "-12"
+      },
+      {"dc:title": "Missing EID"},
+      {"eid": "2-s2.0-789"}
+    ]
+  }
+}

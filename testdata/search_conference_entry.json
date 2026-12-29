@@ -1,0 +1,18 @@
+{
+  "search-results": {
+    "opensearch:totalResults": "1",
+    "entry": [
+      {
+        "eid": "2-s2.0-123",
+        "dc:identifier": "SCOPUS_ID:123",
+        "dc:title": "A useful paper",
+        "dc:creator": "Ivanov, I.",
+        "prism:doi": "https://doi.org/10.1000/Test",
+        "prism:coverDate": "2025-03-01",
+        "prism:publicationName": "Proceedings of Science",
+        "citedby-count": "9",
+        "subtypeDescription": "Conference Paper"
+      }
+    ]
+  }
+}

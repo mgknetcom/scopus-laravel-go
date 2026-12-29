@@ -1,0 +1,11 @@
+{
+  "abstracts-retrieval-response": {
+    "authors": {
+      "author": [
+        "not an author",
+        {"surname": "Petrova", "initials": "M."},
+        {"surname": "Georgiev", "initials": "G."}
+      ]
+    }
+  }
+}

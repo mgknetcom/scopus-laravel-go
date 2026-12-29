@@ -1,0 +1,30 @@
+{
+  "abstracts-retrieval-response": {
+    "coredata": {
+      "dc:title": "A useful paper",
+      "prism:doi": "10.1000/Test",
+      "prism:coverDate": "2025-03-01",
+      "citedby-count": "10",
+      "subtypeDescription": "Conference Paper"
+    },
+    "authors": {
+      "author": [
+        {"surname": "Ivanov", "initials": "I."},
+        {"surname": "Petrova", "initials": "P."}
+      ]
+    },
+    "item": {
+      "bibrecord": {
+        "head": {
+          "source": {
+            "isbn": {"$": "978-1-2345-6789-0"},
+            "publicationyear": {"@first": "2025"},
+            "volisspag": {"pagerange": {"@first": "12", "@last": "19"}},
+            "publisher": {"publishername": "Academic Press"},
+            "additional-srcinfo": {"conferenceinfo": {"confevent": {"confname": "Science 2025"}}}
+          }
+        }
+      }
+    }
+  }
+}

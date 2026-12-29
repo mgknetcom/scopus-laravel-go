@@ -1,0 +1,13 @@
+{
+  "abstracts-retrieval-response": {
+    "coredata": {
+      "dc:title": "A Scopus paper",
+      "prism:doi": "10.1000/example",
+      "prism:coverDate": "2024-01-01",
+      "citedby-count": "7",
+      "subtypeDescription": "Article"
+    },
+    "authors": {"author": {"surname": "Ivanov", "initials": "I."}},
+    "item": {"bibrecord": {"head": {"source": []}}}
+  }
+}

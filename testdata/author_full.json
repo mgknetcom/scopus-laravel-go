@@ -1,0 +1,20 @@
+{
+  "author-retrieval-response": [
+    {
+      "coredata": {
+        "citation-count": "1,234",
+        "document-count": "42",
+        "cited-by-count": "29"
+      },
+      "h-index": "17",
+      "coauthor-count": "31",
+      "preferred-name": {
+        "given-name": "Ivan",
+        "surname": "Ivanov",
+        "ce:indexed-name": "Ivanov I.",
+        "initials": "I."
+      },
+      "orcid": "0000-0001-2345-6789"
+    }
+  ]
+}

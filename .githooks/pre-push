@@ -1,0 +1,8 @@
+#!/bin/sh
+# Runs every check before a push. Enable once per clone:
+#   git config core.hooksPath .githooks
+# Requires Docker. Skip in an emergency with: git push --no-verify
+set -e
+cd "$(git rev-parse --show-toplevel)"
+echo "pre-push: running make check (Docker)"
+make check

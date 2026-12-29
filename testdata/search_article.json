@@ -1,0 +1,17 @@
+{
+  "search-results": {
+    "opensearch:totalResults": "1",
+    "entry": [
+      {
+        "eid": "2-s2.0-123",
+        "dc:identifier": "SCOPUS_ID:123",
+        "dc:title": "A Scopus paper",
+        "prism:doi": "10.1000/example",
+        "prism:coverDate": "2024-01-01",
+        "prism:publicationName": "Journal of Tests",
+        "citedby-count": "7",
+        "subtypeDescription": "Article"
+      }
+    ]
+  }
+}

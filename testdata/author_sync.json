@@ -1,0 +1,14 @@
+{
+  "author-retrieval-response": [
+    {
+      "coredata": {
+        "citation-count": "321",
+        "document-count": "25",
+        "cited-by-count": "88"
+      },
+      "h-index": "11",
+      "coauthor-count": "17",
+      "preferred-name": {"ce:indexed-name": "Ivanov I."}
+    }
+  ]
+}
